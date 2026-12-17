@@ -1,11 +1,26 @@
-## Claim Management System
+# 🛡️ ClaimFlow — Insurance Claim Management System
 
-This project is aimed at developing an Insurance Claim Management System. This is a web-based application, that allows users to manage the process of filing, tracking, and resolving insurance claims. 
+A full-stack web application built to simplify the end-to-end insurance claims lifecycle—from filing an incident report and uploading supporting evidence to tracking resolution status in real time.
 
-The system allows users to create new claims, provide details about the incident, upload supporting documents, and track the progress of their claim.
+## ✨ What It Does
 
+* **File New Claims** — Submit structured incident details quickly through an intuitive web form.
+* **Upload Supporting Documents** — Attach proof, receipts, and incident-related files directly to each claim.
+* **Track Claim Progress** — Monitor claim statuses transparently from initial submission through final resolution.
+* **Centralized Management** — Organize, review, and manage claims efficiently in one unified portal.
 
-### Technologies Used:
-1. Frontend (React + Bootstrap 5)
-2. Backend (Spring Boot)
-3. Database (MySQL)
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend** | React, Bootstrap 5 |
+| **Backend** | Java, Spring Boot |
+| **Database** | MySQL |
+
+## 📂 Project Structure
+
+```text
+claim-management-system/
+├── backend/       # Spring Boot REST API & business logic
+├── frontend/      # React + Bootstrap 5 client application
+└── README.md
